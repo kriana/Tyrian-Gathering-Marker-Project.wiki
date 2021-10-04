@@ -1,7 +1,46 @@
 Welcome to the Tyrian-Gathering-Marker-Project wiki! Here you can find general node information.
 
-== [[Wood]] ==
+== Wood ==
+* Green
+* Soft
+* Hard
+* Seasoned
+* Elder
+* Ancient
 
-== [[Ore]] ==
+== Ore ==
+* Copper
+* Iron
+* Silver
+* Gold
+* Platinum
+* Mithril
+* Orichalcum
 
-== [[Plants]] ==
+== Plants ==
+* Artichoke
+* Asparagus
+* Blackberry
+* Blueberry
+* Black Crocus
+* Butternut Squash
+* Cabbage
+* Cactus
+* Carrot
+* Cauliflower
+* Cayenne Pepper
+* Clam
+* Coral
+* Flax
+* Ghost Pepper
+* Grape
+* Herbs
+*:- Cluster of Desert Herbs
+*:- Cluster of Herbs
+*:- Herb Patch
+*:- Herb Seedlings
+*:- Herb Sprouts
+*:- Mature Herbs
+*:- Verdant Herbs
+*:-  Young Herbs
+* Jungle Plants
