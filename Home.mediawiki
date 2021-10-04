@@ -44,3 +44,30 @@ Welcome to the Tyrian-Gathering-Marker-Project wiki! Here you can find general n
 *:- Verdant Herbs
 *:-  Young Herbs
 * Jungle Plants
+* Kale
+* Leek
+* Lettuce
+* Lotus
+* Mushrooms
+*:- Button Mushrooms
+*:- Portobello Mushrooms
+*:- Varied Mushrooms
+* Mussel
+* Omnomberries
+* Onion
+* Orrian Truffle
+* Passiflora
+* Potato
+* Rasberries
+* Root Vegetables
+*:- Taproots
+*:- Variegated Taproots
+*:- Winter Root Vegetables
+* Sawgill Mushrooms
+* Scallions
+* Seaweed
+* Snow Truffle
+* Spinach
+* Strawberry Patch
+* Sugar Pumpkin
+* Zucchini
